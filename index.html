@@ -1,0 +1,1897 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Barrier Reef Motel | Innisfail Queensland</title>
+
+<style>
+:root{
+  --navy:#092a3a;
+  --deep:#061d29;
+  --teal:#087f87;
+  --aqua:#2eb7b1;
+  --sand:#f3eadb;
+  --cream:#fbf8f1;
+  --gold:#d0a65a;
+  --text:#26383d;
+  --muted:#68787b;
+  --line:#dfe6e3;
+  --white:#fff;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:Arial,Helvetica,sans-serif;
+  color:var(--text);
+  background:var(--cream);
+  line-height:1.65;
+}
+
+a{
+  text-decoration:none;
+  color:inherit;
+}
+
+img{
+  width:100%;
+  display:block;
+}
+
+.container{
+  width:min(1180px,92%);
+  margin:auto;
+}
+
+/* TOP BAR */
+.topbar{
+  background:var(--deep);
+  color:#c9d9dc;
+  font-size:12px;
+  padding:9px 0;
+}
+
+.topbar-inner{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.topbar a{
+  color:#62d6d0;
+}
+
+/* NAV */
+nav{
+  position:sticky;
+  top:0;
+  z-index:1000;
+  background:rgba(251,248,241,.97);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+
+.nav-inner{
+  min-height:80px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.logo{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.logo-mark{
+  width:45px;
+  height:45px;
+  border-radius:50%;
+  background:var(--teal);
+  color:white;
+  display:grid;
+  place-items:center;
+  font-size:20px;
+  font-weight:bold;
+}
+
+.logo-text strong{
+  display:block;
+  color:var(--deep);
+  font-family:Georgia,serif;
+  font-size:20px;
+}
+
+.logo-text span{
+  display:block;
+  font-size:9px;
+  color:var(--muted);
+  text-transform:uppercase;
+  letter-spacing:2px;
+}
+
+.nav-links{
+  display:flex;
+  align-items:center;
+  gap:27px;
+  font-size:12px;
+  text-transform:uppercase;
+  letter-spacing:1px;
+  font-weight:bold;
+}
+
+.nav-links a:hover{
+  color:var(--teal);
+}
+
+.nav-book{
+  background:var(--teal);
+  color:white!important;
+  padding:12px 19px;
+  border-radius:5px;
+}
+
+/* HERO */
+.hero{
+  min-height:700px;
+  display:flex;
+  align-items:center;
+  position:relative;
+  overflow:hidden;
+  color:white;
+  background:
+    linear-gradient(90deg,rgba(3,24,34,.88),rgba(4,39,49,.64),rgba(4,30,37,.25)),
+    url("https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&w=1900&q=85")
+    center/cover;
+}
+
+.hero-content{
+  max-width:700px;
+  padding:110px 0;
+}
+
+.eyebrow{
+  color:#72e0d9;
+  font-size:11px;
+  font-weight:bold;
+  letter-spacing:3px;
+  text-transform:uppercase;
+  margin-bottom:17px;
+}
+
+.hero h1{
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:clamp(48px,7vw,84px);
+  line-height:1.02;
+  font-weight:normal;
+  margin-bottom:23px;
+}
+
+.hero h1 span{
+  color:#79ddd5;
+}
+
+.hero p{
+  max-width:610px;
+  font-size:19px;
+  color:#e3eeee;
+  margin-bottom:32px;
+}
+
+.hero-buttons{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+}
+
+.btn{
+  display:inline-block;
+  padding:14px 22px;
+  border-radius:5px;
+  font-size:11px;
+  font-weight:bold;
+  letter-spacing:1.2px;
+  text-transform:uppercase;
+  transition:.25s;
+}
+
+.btn-primary{
+  background:var(--aqua);
+  color:#062b30;
+}
+
+.btn-primary:hover{
+  background:#69d6d0;
+  transform:translateY(-2px);
+}
+
+.btn-outline{
+  border:1px solid rgba(255,255,255,.65);
+  color:white;
+}
+
+.btn-outline:hover{
+  background:white;
+  color:var(--deep);
+}
+
+/* QUICK INFO */
+.quick{
+  background:white;
+  border-bottom:1px solid var(--line);
+}
+
+.quick-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+}
+
+.quick-item{
+  padding:24px 18px;
+  text-align:center;
+  border-right:1px solid var(--line);
+}
+
+.quick-item:last-child{
+  border-right:0;
+}
+
+.quick-item strong{
+  display:block;
+  color:var(--deep);
+  font-size:14px;
+  margin-bottom:3px;
+}
+
+.quick-item span{
+  color:var(--muted);
+  font-size:12px;
+}
+
+/* ABOUT */
+.about{
+  padding:105px 0;
+}
+
+.about-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:70px;
+  align-items:center;
+}
+
+.section-label{
+  color:var(--teal);
+  font-size:11px;
+  font-weight:bold;
+  letter-spacing:2.5px;
+  text-transform:uppercase;
+  margin-bottom:13px;
+}
+
+h2{
+  font-family:Georgia,"Times New Roman",serif;
+  font-weight:normal;
+  color:var(--deep);
+  font-size:47px;
+  line-height:1.15;
+  margin-bottom:20px;
+}
+
+.about p{
+  color:var(--muted);
+  font-size:16px;
+  margin-bottom:16px;
+}
+
+.about-image{
+  position:relative;
+}
+
+.about-image img{
+  height:470px;
+  object-fit:cover;
+  border-radius:10px;
+}
+
+.image-card{
+  position:absolute;
+  bottom:25px;
+  left:25px;
+  background:white;
+  padding:19px 23px;
+  border-left:4px solid var(--gold);
+  box-shadow:0 10px 35px rgba(0,0,0,.14);
+}
+
+.image-card strong{
+  display:block;
+  color:var(--deep);
+}
+
+.image-card span{
+  font-size:12px;
+  color:var(--muted);
+}
+
+/* ROOMS */
+.rooms{
+  padding:105px 0;
+  background:var(--sand);
+}
+
+.heading{
+  text-align:center;
+  max-width:720px;
+  margin:0 auto 55px;
+}
+
+.heading p{
+  color:var(--muted);
+}
+
+.room-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
+}
+
+.room{
+  background:white;
+  border-radius:9px;
+  overflow:hidden;
+  border:1px solid #e5ddd0;
+  transition:.25s;
+}
+
+.room:hover{
+  transform:translateY(-5px);
+  box-shadow:0 14px 35px rgba(35,45,43,.1);
+}
+
+.room img{
+  height:270px;
+  object-fit:cover;
+}
+
+.room-body{
+  padding:25px;
+}
+
+.room-body h3{
+  font-family:Georgia,serif;
+  font-size:24px;
+  font-weight:normal;
+  color:var(--deep);
+  margin-bottom:8px;
+}
+
+.room-body p{
+  font-size:13px;
+  color:var(--muted);
+}
+
+/* FEATURES */
+.features{
+  padding:105px 0;
+  background:white;
+}
+
+.features-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:18px;
+}
+
+.feature{
+  padding:28px 22px;
+  background:#f6faf8;
+  border:1px solid var(--line);
+  border-radius:8px;
+}
+
+.feature-icon{
+  width:46px;
+  height:46px;
+  border-radius:50%;
+  background:#dff4f1;
+  color:var(--teal);
+  display:grid;
+  place-items:center;
+  margin-bottom:18px;
+  font-size:18px;
+}
+
+.feature h3{
+  color:var(--deep);
+  font-family:Georgia,serif;
+  font-size:19px;
+  margin-bottom:7px;
+}
+
+.feature p{
+  color:var(--muted);
+  font-size:13px;
+}
+
+/* EXPERIENCE */
+.experience{
+  padding:105px 0;
+  background:var(--deep);
+  color:white;
+}
+
+.experience-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:65px;
+  align-items:center;
+}
+
+.experience h2{
+  color:white;
+}
+
+.experience p{
+  color:#bfd0d3;
+  margin-bottom:17px;
+}
+
+.experience-image img{
+  height:490px;
+  object-fit:cover;
+  border-radius:10px;
+}
+
+.experience-list{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:11px;
+  margin:28px 0;
+}
+
+.experience-list div{
+  border:1px solid #23404a;
+  background:#0d303c;
+  padding:13px 14px;
+  border-radius:5px;
+  font-size:13px;
+  color:#d6e6e7;
+}
+
+.experience-list div:before{
+  content:"✓";
+  color:#62d6d0;
+  margin-right:8px;
+}
+
+/* LOCAL */
+.local{
+  padding:105px 0;
+  background:#f5f8f6;
+}
+
+.local-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
+}
+
+.local-card{
+  min-height:230px;
+  padding:30px;
+  background:white;
+  border:1px solid var(--line);
+  border-radius:9px;
+}
+
+.local-number{
+  color:var(--gold);
+  font-size:12px;
+  font-weight:bold;
+  margin-bottom:16px;
+}
+
+.local-card h3{
+  font-family:Georgia,serif;
+  color:var(--deep);
+  font-size:22px;
+  margin-bottom:10px;
+}
+
+.local-card p{
+  color:var(--muted);
+  font-size:13px;
+}
+
+/* CTA */
+.cta{
+  padding:95px 0;
+  text-align:center;
+  color:white;
+  background:
+    linear-gradient(rgba(5,31,40,.9),rgba(5,31,40,.9)),
+    url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1800&q=85")
+    center/cover;
+}
+
+.cta h2{
+  color:white;
+}
+
+.cta p{
+  max-width:650px;
+  margin:0 auto 28px;
+  color:#cbd9da;
+}
+
+/* CONTACT */
+.contact{
+  padding:105px 0;
+  background:white;
+}
+
+.contact-grid{
+  display:grid;
+  grid-template-columns:.9fr 1.1fr;
+  gap:55px;
+}
+
+.contact-description{
+  color:var(--muted);
+}
+
+.contact-info{
+  display:grid;
+  gap:17px;
+  margin-top:30px;
+}
+
+.contact-item{
+  display:flex;
+  gap:14px;
+  padding-bottom:17px;
+  border-bottom:1px solid var(--line);
+}
+
+.contact-icon{
+  width:40px;
+  height:40px;
+  flex-shrink:0;
+  border-radius:8px;
+  background:#e3f4f1;
+  color:var(--teal);
+  display:grid;
+  place-items:center;
+}
+
+.contact-item strong{
+  display:block;
+  color:var(--deep);
+  margin-bottom:3px;
+}
+
+.contact-item span{
+  color:var(--muted);
+  font-size:14px;
+}
+
+.map{
+  min-height:430px;
+  border:1px solid var(--line);
+  border-radius:10px;
+  overflow:hidden;
+}
+
+.map iframe{
+  width:100%;
+  height:100%;
+  min-height:430px;
+  border:0;
+}
+
+/* TECHNIZEN */
+.promo{
+  padding:90px 20px;
+  text-align:center;
+  background:
+    linear-gradient(135deg,#111a20,#06131b);
+  color:white;
+  position:relative;
+  overflow:hidden;
+}
+
+.promo:before{
+  content:"";
+  position:absolute;
+  width:500px;
+  height:500px;
+  border:1px solid rgba(50,190,181,.18);
+  border-radius:50%;
+  left:-220px;
+  top:-270px;
+}
+
+.promo:after{
+  content:"";
+  position:absolute;
+  width:450px;
+  height:450px;
+  border:1px solid rgba(50,190,181,.13);
+  border-radius:50%;
+  right:-210px;
+  bottom:-280px;
+}
+
+.promo-inner{
+  position:relative;
+  z-index:2;
+  max-width:900px;
+  margin:auto;
+}
+
+.promo-tag{
+  color:#5ed8d1;
+  font-size:11px;
+  font-weight:bold;
+  letter-spacing:3px;
+  text-transform:uppercase;
+  margin-bottom:14px;
+}
+
+.promo h2{
+  color:white;
+  font-size:46px;
+  margin-bottom:12px;
+}
+
+.promo h3{
+  color:#6fd9d2;
+  font-size:24px;
+  margin-bottom:17px;
+}
+
+.promo p{
+  max-width:720px;
+  margin:0 auto 24px;
+  color:#bcc9cd;
+  font-size:14px;
+}
+
+.price{
+  color:white;
+  font-size:33px;
+  font-weight:bold;
+  margin:18px 0 24px;
+}
+
+.promo-buttons{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:12px;
+}
+
+.promo-btn{
+  padding:14px 20px;
+  background:#2eb7b1;
+  color:#05292b;
+  border-radius:5px;
+  font-size:11px;
+  font-weight:bold;
+  letter-spacing:1px;
+  text-transform:uppercase;
+}
+
+.promo-btn.secondary{
+  background:transparent;
+  border:1px solid #3a9290;
+  color:#72dad4;
+}
+
+/* FOOTER */
+footer{
+  background:#041016;
+  color:#85979d;
+}
+
+.footer-main{
+  padding:55px 0 45px;
+  display:grid;
+  grid-template-columns:1.5fr 1fr 1fr;
+  gap:40px;
+}
+
+.footer-main h3{
+  color:white;
+  font-family:Georgia,serif;
+  font-size:19px;
+  font-weight:normal;
+  margin-bottom:14px;
+}
+
+.footer-main p,
+.footer-main a{
+  font-size:13px;
+}
+
+.footer-main a:hover{
+  color:#63d6d0;
+}
+
+.footer-bottom{
+  border-top:1px solid #1a2b32;
+  padding:28px 0;
+  text-align:center;
+  font-size:12px;
+  color:#718287;
+}
+
+.footer-bottom a{
+  color:#61d6d0;
+}
+
+/* POPUP */
+.popup-overlay{
+  position:fixed;
+  inset:0;
+  z-index:9999;
+  background:rgba(1,14,21,.82);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+}
+
+.popup{
+  width:100%;
+  max-width:570px;
+  background:#fffdf8;
+  border-radius:11px;
+  padding:42px 38px;
+  text-align:center;
+  border-top:4px solid var(--teal);
+  box-shadow:0 25px 80px rgba(0,0,0,.4);
+}
+
+.popup-logo{
+  width:52px;
+  height:52px;
+  border-radius:50%;
+  background:var(--teal);
+  color:white;
+  display:grid;
+  place-items:center;
+  margin:0 auto 18px;
+  font-weight:bold;
+  font-size:19px;
+}
+
+.popup h2{
+  font-size:30px;
+  margin-bottom:13px;
+}
+
+.popup p{
+  color:var(--muted);
+  font-size:14px;
+  margin-bottom:11px;
+}
+
+.popup strong{
+  color:var(--deep);
+}
+
+.popup-btn{
+  display:inline-block;
+  margin-top:14px;
+  padding:13px 23px;
+  background:var(--deep);
+  color:white;
+  border-radius:5px;
+  font-size:11px;
+  font-weight:bold;
+  letter-spacing:1px;
+  text-transform:uppercase;
+}
+
+/* FLOATING WHATSAPP */
+.whatsapp{
+  position:fixed;
+  right:20px;
+  bottom:20px;
+  width:57px;
+  height:57px;
+  border-radius:50%;
+  background:#2eb7b1;
+  color:#06292b;
+  display:grid;
+  place-items:center;
+  z-index:500;
+  font-size:22px;
+  font-weight:bold;
+  box-shadow:0 8px 28px rgba(0,0,0,.22);
+}
+
+/* RESPONSIVE */
+@media(max-width:950px){
+
+  .nav-links{
+    display:none;
+  }
+
+  .about-grid,
+  .experience-grid,
+  .contact-grid{
+    grid-template-columns:1fr;
+  }
+
+  .room-grid{
+    grid-template-columns:1fr 1fr;
+  }
+
+  .features-grid{
+    grid-template-columns:1fr 1fr;
+  }
+
+  .local-grid{
+    grid-template-columns:1fr 1fr;
+  }
+
+  .quick-grid{
+    grid-template-columns:1fr 1fr;
+  }
+
+  .quick-item:nth-child(2){
+    border-right:0;
+  }
+
+  .experience-image{
+    order:-1;
+  }
+
+  .footer-main{
+    grid-template-columns:1fr 1fr;
+  }
+}
+
+@media(max-width:600px){
+
+  .topbar-inner{
+    justify-content:center;
+    text-align:center;
+  }
+
+  .topbar .right{
+    display:none;
+  }
+
+  .hero{
+    min-height:650px;
+  }
+
+  .hero h1{
+    font-size:49px;
+  }
+
+  .hero p{
+    font-size:17px;
+  }
+
+  h2{
+    font-size:37px;
+  }
+
+  .about,
+  .rooms,
+  .features,
+  .experience,
+  .local,
+  .contact{
+    padding:75px 0;
+  }
+
+  .room-grid,
+  .features-grid,
+  .local-grid,
+  .quick-grid,
+  .footer-main{
+    grid-template-columns:1fr;
+  }
+
+  .quick-item{
+    border-right:0;
+    border-bottom:1px solid var(--line);
+  }
+
+  .quick-item:last-child{
+    border-bottom:0;
+  }
+
+  .experience-list{
+    grid-template-columns:1fr;
+  }
+
+  .about-image img,
+  .experience-image img{
+    height:350px;
+  }
+
+  .promo h2{
+    font-size:38px;
+  }
+
+  .promo h3{
+    font-size:20px;
+  }
+
+  .price{
+    font-size:27px;
+  }
+
+  .popup{
+    padding:35px 22px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE LOAD POPUP -->
+<div class="popup-overlay" id="techPopup">
+
+  <div class="popup">
+
+    <div class="popup-logo">T</div>
+
+    <div class="section-label">
+      Website Concept
+    </div>
+
+    <h2>Sample Website Concept</h2>
+
+    <p>
+      This sample website concept has been created by
+      <strong>Technizen Solutions</strong>.
+    </p>
+
+    <p>
+      This demonstration shows how a professional online presence
+      could be designed for a local Australian accommodation business.
+    </p>
+
+    <p>
+      All rights reserved to Technizen Solutions.
+      Visit <strong>technizen.com.au</strong> for website solutions.
+    </p>
+
+    <p>
+      <strong>Technizen WhatsApp: +61 3 4236 1236</strong>
+    </p>
+
+    <a
+      href="#home"
+      class="popup-btn"
+      onclick="closePopup()">
+      Continue to Website
+    </a>
+
+  </div>
+
+</div>
+
+
+<!-- TOP BAR -->
+<div class="topbar">
+
+  <div class="container topbar-inner">
+
+    <div>
+      Comfortable Stays · Innisfail · Far North Queensland
+    </div>
+
+    <div class="right">
+      Call
+      <a href="tel:+61740614988">
+        (07) 4061 4988
+      </a>
+    </div>
+
+  </div>
+
+</div>
+
+
+<!-- NAVIGATION -->
+<nav>
+
+  <div class="container nav-inner">
+
+    <a href="#home" class="logo">
+
+      <div class="logo-mark">
+        BR
+      </div>
+
+      <div class="logo-text">
+
+        <strong>
+          Barrier Reef Motel
+        </strong>
+
+        <span>
+          Innisfail · Queensland
+        </span>
+
+      </div>
+
+    </a>
+
+
+    <div class="nav-links">
+
+      <a href="#about">About</a>
+      <a href="#rooms">Stay</a>
+      <a href="#features">Facilities</a>
+      <a href="#contact">Location</a>
+
+      <a
+        href="https://wa.me/61342361236"
+        class="nav-book">
+        Enquire Now
+      </a>
+
+    </div>
+
+  </div>
+
+</nav>
+
+
+<!-- HERO -->
+<section class="hero" id="home">
+
+  <div class="container">
+
+    <div class="hero-content">
+
+      <div class="eyebrow">
+        Welcome To Innisfail
+      </div>
+
+      <h1>
+        Your comfortable
+        <span>Queensland stay.</span>
+      </h1>
+
+      <p>
+        A welcoming place to rest, recharge and explore the tropical
+        beauty of Innisfail and the surrounding Cassowary Coast.
+      </p>
+
+      <div class="hero-buttons">
+
+        <a
+          href="#rooms"
+          class="btn btn-primary">
+          Explore Your Stay
+        </a>
+
+        <a
+          href="#contact"
+          class="btn btn-outline">
+          Find Us
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- QUICK INFO -->
+<section class="quick">
+
+  <div class="container quick-grid">
+
+    <div class="quick-item">
+
+      <strong>Comfortable Accommodation</strong>
+
+      <span>
+        Relax after a day of travel
+      </span>
+
+    </div>
+
+
+    <div class="quick-item">
+
+      <strong>Great Innisfail Location</strong>
+
+      <span>
+        Conveniently located in town
+      </span>
+
+    </div>
+
+
+    <div class="quick-item">
+
+      <strong>Explore The Cassowary Coast</strong>
+
+      <span>
+        Tropical Queensland at your doorstep
+      </span>
+
+    </div>
+
+
+    <div class="quick-item">
+
+      <strong>Easy Travel Stop</strong>
+
+      <span>
+        A practical base for your journey
+      </span>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ABOUT -->
+<section class="about" id="about">
+
+  <div class="container about-grid">
+
+    <div>
+
+      <div class="section-label">
+        About Your Stay
+      </div>
+
+      <h2>
+        Settle in. Slow down. Enjoy Innisfail.
+      </h2>
+
+      <p>
+        Barrier Reef Motel offers a convenient base for travellers
+        visiting Innisfail and the beautiful Cassowary Coast region.
+      </p>
+
+      <p>
+        Whether you're passing through, visiting family, exploring
+        Far North Queensland or taking a break from the road,
+        a comfortable place to rest makes all the difference.
+      </p>
+
+      <p>
+        Discover the relaxed character of Innisfail while keeping
+        the region's natural attractions within easy reach.
+      </p>
+
+      <a
+        href="#contact"
+        class="btn btn-primary"
+        style="margin-top:12px;">
+        Plan Your Visit
+      </a>
+
+    </div>
+
+
+    <div class="about-image">
+
+      <img
+        src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=1200&q=85"
+        alt="Comfortable motel accommodation">
+
+      <div class="image-card">
+
+        <strong>
+          Innisfail · Queensland
+        </strong>
+
+        <span>
+          A convenient base for your tropical getaway
+        </span>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ROOMS -->
+<section class="rooms" id="rooms">
+
+  <div class="container">
+
+    <div class="heading">
+
+      <div class="section-label">
+        Your Stay
+      </div>
+
+      <h2>
+        A place to rest comfortably.
+      </h2>
+
+      <p>
+        Designed around the simple things travellers appreciate —
+        comfort, convenience and a relaxing place to unwind.
+      </p>
+
+    </div>
+
+
+    <div class="room-grid">
+
+      <article class="room">
+
+        <img
+          src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1000&q=85"
+          alt="Comfortable motel room">
+
+        <div class="room-body">
+
+          <h3>
+            Comfortable Rooms
+          </h3>
+
+          <p>
+            A welcoming space to relax and recharge after
+            a day exploring the region.
+          </p>
+
+        </div>
+
+      </article>
+
+
+      <article class="room">
+
+        <img
+          src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1000&q=85"
+          alt="Hotel bedroom">
+
+        <div class="room-body">
+
+          <h3>
+            Relaxing Retreat
+          </h3>
+
+          <p>
+            Settle into a calm environment where you can
+            take a break from the road.
+          </p>
+
+        </div>
+
+      </article>
+
+
+      <article class="room">
+
+        <img
+          src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?auto=format&fit=crop&w=1000&q=85"
+          alt="Motel accommodation">
+
+        <div class="room-body">
+
+          <h3>
+            Convenient Base
+          </h3>
+
+          <p>
+            Stay close to Innisfail while planning your next
+            adventure around the Cassowary Coast.
+          </p>
+
+        </div>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- FEATURES -->
+<section class="features" id="features">
+
+  <div class="container">
+
+    <div class="heading">
+
+      <div class="section-label">
+        Facilities & Convenience
+      </div>
+
+      <h2>
+        Everything starts with a comfortable stay.
+      </h2>
+
+      <p>
+        A practical accommodation experience for visitors,
+        road travellers and guests exploring the region.
+      </p>
+
+    </div>
+
+
+    <div class="features-grid">
+
+      <div class="feature">
+
+        <div class="feature-icon">
+          ◇
+        </div>
+
+        <h3>
+          Comfortable Stay
+        </h3>
+
+        <p>
+          A welcoming place to relax and recharge during your visit.
+        </p>
+
+      </div>
+
+
+      <div class="feature">
+
+        <div class="feature-icon">
+          ◎
+        </div>
+
+        <h3>
+          Convenient Location
+        </h3>
+
+        <p>
+          A practical base for exploring Innisfail and nearby attractions.
+        </p>
+
+      </div>
+
+
+      <div class="feature">
+
+        <div class="feature-icon">
+          ◷
+        </div>
+
+        <h3>
+          Travel Friendly
+        </h3>
+
+        <p>
+          Well suited to travellers making their way through Far North Queensland.
+        </p>
+
+      </div>
+
+
+      <div class="feature">
+
+        <div class="feature-icon">
+          ♧
+        </div>
+
+        <h3>
+          Tropical Surroundings
+        </h3>
+
+        <p>
+          Experience the lush landscapes and relaxed atmosphere of the region.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- EXPERIENCE -->
+<section class="experience">
+
+  <div class="container experience-grid">
+
+    <div>
+
+      <div class="section-label">
+        Explore More
+      </div>
+
+      <h2>
+        Discover the Cassowary Coast.
+      </h2>
+
+      <p>
+        Innisfail is surrounded by tropical landscapes, waterways,
+        rainforest and coastal experiences.
+      </p>
+
+      <p>
+        Use your stay as a starting point for discovering the
+        natural beauty and unique character of Far North Queensland.
+      </p>
+
+
+      <div class="experience-list">
+
+        <div>
+          Tropical Rainforest
+        </div>
+
+        <div>
+          Waterfalls & Nature
+        </div>
+
+        <div>
+          Cassowary Coast
+        </div>
+
+        <div>
+          Local Innisfail
+        </div>
+
+        <div>
+          Scenic Drives
+        </div>
+
+        <div>
+          Regional Attractions
+        </div>
+
+      </div>
+
+      <a
+        href="#contact"
+        class="btn btn-primary">
+        Plan Your Stay
+      </a>
+
+    </div>
+
+
+    <div class="experience-image">
+
+      <img
+        src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1200&q=85"
+        alt="Tropical Queensland landscape">
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- LOCAL -->
+<section class="local">
+
+  <div class="container">
+
+    <div class="heading">
+
+      <div class="section-label">
+        In & Around Innisfail
+      </div>
+
+      <h2>
+        More than just a place to sleep.
+      </h2>
+
+      <p>
+        Make your visit about the destination as well as the stay.
+      </p>
+
+    </div>
+
+
+    <div class="local-grid">
+
+      <div class="local-card">
+
+        <div class="local-number">
+          01 · TROPICAL
+        </div>
+
+        <h3>
+          Rainforest Country
+        </h3>
+
+        <p>
+          Explore the lush tropical landscapes and rainforest
+          environments surrounding the region.
+        </p>
+
+      </div>
+
+
+      <div class="local-card">
+
+        <div class="local-number">
+          02 · COAST
+        </div>
+
+        <h3>
+          Cassowary Coast
+        </h3>
+
+        <p>
+          Discover the coastline, natural scenery and relaxed
+          character of this beautiful part of Queensland.
+        </p>
+
+      </div>
+
+
+      <div class="local-card">
+
+        <div class="local-number">
+          03 · TOWN
+        </div>
+
+        <h3>
+          Innisfail
+        </h3>
+
+        <p>
+          Experience the local town, its history, food,
+          shops and friendly regional atmosphere.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- CTA -->
+<section class="cta">
+
+  <div class="container">
+
+    <div class="section-label">
+      Planning A Trip?
+    </div>
+
+    <h2>
+      Make Barrier Reef Motel your Innisfail base.
+    </h2>
+
+    <p>
+      Whether you're passing through or staying a little longer,
+      discover a comfortable place to rest while exploring the region.
+    </p>
+
+    <a
+      href="https://wa.me/61342361236"
+      class="btn btn-primary">
+      Make An Enquiry
+    </a>
+
+  </div>
+
+</section>
+
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+
+  <div class="container contact-grid">
+
+    <div>
+
+      <div class="section-label">
+        Find Us
+      </div>
+
+      <h2>
+        Welcome to Innisfail.
+      </h2>
+
+      <p class="contact-description">
+        Barrier Reef Motel is located on River Avenue in Innisfail,
+        Queensland — a convenient base for travellers exploring the region.
+      </p>
+
+
+      <div class="contact-info">
+
+        <div class="contact-item">
+
+          <div class="contact-icon">
+            ⌂
+          </div>
+
+          <div>
+
+            <strong>
+              Address
+            </strong>
+
+            <span>
+              2 River Ave, Innisfail QLD 4860, Australia
+            </span>
+
+          </div>
+
+        </div>
+
+
+        <div class="contact-item">
+
+          <div class="contact-icon">
+            ☎
+          </div>
+
+          <div>
+
+            <strong>
+              Phone
+            </strong>
+
+            <span>
+              <a href="tel:+61740614988">
+                (07) 4061 4988
+              </a>
+            </span>
+
+          </div>
+
+        </div>
+
+
+        <div class="contact-item">
+
+          <div class="contact-icon">
+            ◎
+          </div>
+
+          <div>
+
+            <strong>
+              Location
+            </strong>
+
+            <span>
+              South Innisfail · Queensland
+            </span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <br>
+
+      <a
+        href="https://www.google.com/maps/place/Barrier+Reef+Motel/@-17.5333337,146.0294485,17z"
+        target="_blank"
+        class="btn"
+        style="background:var(--deep);color:white;">
+        Get Directions
+      </a>
+
+    </div>
+
+
+    <div class="map">
+
+      <iframe
+        src="https://www.google.com/maps?q=Barrier+Reef+Motel,+2+River+Ave,+Innisfail+QLD+4860&output=embed"
+        loading="lazy"
+        allowfullscreen>
+      </iframe>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- TECHNIZEN PROMO -->
+<section class="promo">
+
+  <div class="promo-inner">
+
+    <div class="promo-tag">
+      Website Solution For Australian Businesses
+    </div>
+
+    <h2>
+      LOVE THIS WEBSITE?
+    </h2>
+
+    <h3>
+      We Can Build A Similar Or Even Better Website For You.
+    </h3>
+
+    <p>
+      Give your business a professional online presence with
+      a custom website and your own domain such as
+      <strong>yourbusiness.com.au</strong>.
+    </p>
+
+    <div class="price">
+      Single page site starting A$299 for first year
+    </div>
+
+    <p>
+      <strong>Renewal 60% OFF</strong>
+      <br><br>
+      ✓ Own domain &nbsp; · &nbsp;
+      ✓ Brand protection &nbsp; · &nbsp;
+      ✓ 24x7 availability
+      <br>
+      ✓ Booking & enquiry management &nbsp; · &nbsp;
+      ✓ Organic traffic & visibility
+      <br>
+      ✓ Professional credibility &nbsp; · &nbsp;
+      ✓ Mobile-friendly design
+      <br>
+      ✓ More enquiries
+    </p>
+
+
+    <div class="promo-buttons">
+
+      <a
+        href="https://wa.me/61342361236"
+        class="promo-btn">
+        BUILD MY WEBSITE
+      </a>
+
+      <a
+        href="https://technizen.com.au/pay299"
+        class="promo-btn secondary">
+        Get this template
+      </a>
+
+      <a
+        href="https://technizen.com.au/promo"
+        class="promo-btn secondary">
+        Browse other templates
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+
+  <div class="container footer-main">
+
+    <div>
+
+      <h3>
+        Barrier Reef Motel
+      </h3>
+
+      <p>
+        A welcoming accommodation base in Innisfail,
+        Queensland, for travellers exploring the Cassowary Coast.
+      </p>
+
+    </div>
+
+
+    <div>
+
+      <h3>
+        Location
+      </h3>
+
+      <p>
+        2 River Ave<br>
+        Innisfail QLD 4860<br>
+        Australia
+      </p>
+
+    </div>
+
+
+    <div>
+
+      <h3>
+        Contact
+      </h3>
+
+      <p>
+        <a href="tel:+61740614988">
+          (07) 4061 4988
+        </a>
+
+        <br><br>
+
+        South Innisfail<br>
+        Queensland
+      </p>
+
+    </div>
+
+  </div>
+
+
+  <div class="footer-bottom" id="7lbpme">
+
+    This sample website was developed by
+    <a href="https://technizen.in/">Technizen Solutions</a>.
+
+    <br><br>
+
+    Want a website like this for your business?
+    Contact Technizen Solutions.
+
+    <br><br>
+
+    © 2026 Technizen Solutions · Sample Website Concept
+
+  </div>
+
+</footer>
+
+
+<!-- FLOATING WHATSAPP -->
+<a
+  href="https://wa.me/61342361236"
+  class="whatsapp"
+  aria-label="Contact Technizen Solutions on WhatsApp">
+  ☎
+</a>
+
+
+<script>
+function closePopup(){
+  document.getElementById("techPopup").style.display="none";
+}
+
+document.addEventListener("keydown",function(e){
+  if(e.key==="Escape"){
+    closePopup();
+  }
+});
+</script>
+
+</body>
+</html>
